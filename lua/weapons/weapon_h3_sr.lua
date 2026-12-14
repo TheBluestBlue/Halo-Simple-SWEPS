@@ -71,7 +71,7 @@ function SWEP:SecondaryAttack()
 	end
 
 	if IsFirstTimePredicted() then
-		self:EmitSound("weapons/zoom.wav", 75, 100, 1, CHAN_STATIC)
+		self:EmitSound("weapons/m6d_zoom.wav", 75, 100, 1, CHAN_STATIC)
 	end
 end
 
