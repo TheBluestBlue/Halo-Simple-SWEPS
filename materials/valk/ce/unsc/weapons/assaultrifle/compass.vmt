@@ -1,0 +1,6 @@
+"unlitgeneric"
+{
+	"$baseTexture"  "valk/CE/UNSC/Weapons/AssaultRifle/compass_d"
+	"$translucent" "1"
+
+}

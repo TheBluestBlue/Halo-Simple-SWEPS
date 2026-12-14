@@ -1,0 +1,6 @@
+"unlitgeneric"
+{
+	"$baseTexture"  "valk/CE/UNSC/Weapons/AssaultRifle/screen1_d"
+	"$ambientocclusion" "1"
+
+}

@@ -1,0 +1,23 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"  "valk/h3/UNSC/weapons/battlerifle/battle_rifle_d"
+	"$bumpmap" "valk/h3/UNSC/weapons/battlerifle/battle_rifle_n"
+	"$ambientocclusion" "1"
+
+	"$selfillum" "1"
+	"$selfillumtint" "[5 5 5]"
+
+	"$phong" "1"
+	"$phongexponenttexture" "valk/Haloreach/unsc/weapons/Assaultbomb/phongexp255"
+	"$phongexponent" "3"
+	"$phongboost" ".5"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges" "[3 5 7]"
+
+	"$detail" "valk/Haloreach/UNSC/weapons/Assaultrifle/detail_gun_microbump"
+	"$detailscale" 20
+	"$detailblendfactor" 10
+	"$detailblendmode" 0
+
+
+}

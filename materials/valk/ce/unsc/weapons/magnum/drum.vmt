@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"  "valk/CE/UNSC/Weapons/Magnum/Drum_d"
+	"$bumpmap" "valk/CE/UNSC/Weapons/Magnum/Drum_n"
+	"$ambientocclusion" "1"
+
+	"$phong" "1"
+	"$phongexponenttexture" "valk/CE/unsc/Weapons/Magnum/phongexp255"
+	"$phongexponent" "10"
+	"$phongboost" "10"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges" "[3 5 7]"
+
+}

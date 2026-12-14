@@ -1,0 +1,25 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"  "valk/h3/UNSC/weapons/SniperRifle/sniper_rifle_d"
+	"$bumpmap" "valk/h3/UNSC/weapons/SniperRifle/sniper_rifle_n"
+	"$ambientocclusion" "1"
+
+
+	"$phong" "1"
+	"$phongexponenttexture" "valk/Haloreach/unsc/weapons/Assaultbomb/phongexp255"
+	"$phongexponent" "2"
+	"$phongboost" "2"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges" "[1 1 1]"
+
+	$rimlight 1
+	$rimlightexponent 50
+	$rimlightboost 0.5
+
+	$detail "valk/h3/UNSC/weapons/shotgun/gun_detail"
+
+	$detailscale 7
+	$detailblendfactor 1
+
+
+}

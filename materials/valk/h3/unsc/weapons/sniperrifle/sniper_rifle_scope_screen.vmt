@@ -1,0 +1,7 @@
+"unlitgeneric"
+{
+	"$baseTexture"  "valk/h3/UNSC/weapons/SniperRifle/sniper_rifle_scope_screen_d"
+	"$translucent" "1"
+	"$color2" "[0 10 0]"
+
+}

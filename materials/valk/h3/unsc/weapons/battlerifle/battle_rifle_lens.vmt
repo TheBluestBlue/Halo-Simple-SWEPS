@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"  "valk/h3/UNSC/weapons/battlerifle/battle_rifle_d"
+	"$bumpmap" "valk/h3/UNSC/weapons/battlerifle/battle_rifle_n"
+	"$ambientocclusion" "1"
+
+	"$envmap" "env_cubemap"
+	"$envmapsaturation" "1"
+	"$envmaptint" "[0 0 5]"
+
+}

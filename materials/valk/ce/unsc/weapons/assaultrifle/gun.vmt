@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"  "valk/CE/UNSC/Weapons/AssaultRifle/AssaultRifle_d"
+	"$bumpmap" "valk/CE/UNSC/Weapons/AssaultRifle/AssaultRifle_n"
+	"$ambientocclusion" "1"
+
+	"$phong" "1"
+	"$phongexponenttexture" "valk/CE/unsc/Weapons/AssaultRifle/phongexp255"
+	"$phongexponent" "2"
+	"$phongboost" "10"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges" "[3 5 7]"
+
+
+
+}
