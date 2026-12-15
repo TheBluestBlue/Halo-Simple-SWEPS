@@ -50,6 +50,8 @@ function SWEP:ShootOnce()
 	local cone = self:GetNWBool("M6DScoped", false) and 0.008 or 0.015
 
 	self:FireBullets({
+		Attacker = self.Owner,
+		Inflictor = self,
 		Num = 1,
 		Src = self.Owner:GetShootPos(),
 		Dir = self.Owner:GetAimVector(),
@@ -129,7 +131,7 @@ if CLIENT then
 end
 
 SWEP.Spawnable = true
-SWEP.PrintName = "Battle Rifle"
+SWEP.PrintName = "H3 Battle Rifle"
 SWEP.Category = "Halo Simple SWEPS"
 SWEP.Author = "BlauBoxx"
 SWEP.HoldType = "ar2"

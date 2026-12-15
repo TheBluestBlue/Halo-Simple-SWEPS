@@ -98,6 +98,8 @@ function SWEP:PrimaryAttack()
 	local cone = level == 0 and 0.015 or 0.008 / level
 
 	self:FireBullets({
+		Attacker = self.Owner,
+		Inflictor = self,
 		Num = 1,
 		Src = self.Owner:GetShootPos(),
 		Dir = self.Owner:GetAimVector(),
@@ -122,7 +124,7 @@ end
 
 SWEP.Spawnable = true
 SWEP.HoldType = "crossbow"
-SWEP.PrintName = "Sniper Rifle"
+SWEP.PrintName = "H3 Sniper Rifle"
 SWEP.Category = "Halo Simple SWEPS"
 SWEP.Author = "BlauBoxx"
 SWEP.ViewModelFOV = 56

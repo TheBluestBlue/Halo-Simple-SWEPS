@@ -30,6 +30,8 @@ function SWEP:PrimaryAttack()
 	if not self:CanPrimaryAttack() then return end
 
 	self:FireBullets({
+		Attacker = self.Owner,
+		Inflictor = self,
 		Num = 1,
 		Src = self.Owner:GetShootPos(),
 		Dir = self.Owner:GetAimVector(),
@@ -53,7 +55,7 @@ if CLIENT then
 end
 
 SWEP.Spawnable = true
-SWEP.PrintName = "Assault Rifle"
+SWEP.PrintName = "HCE Assault Rifle"
 SWEP.Category = "Halo Simple SWEPS"
 SWEP.Author = "BlauBoxx"
 SWEP.HoldType = "ar2"

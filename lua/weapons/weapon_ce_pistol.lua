@@ -76,6 +76,8 @@ function SWEP:PrimaryAttack()
 	local cone = self:GetNWBool("M6DScoped", false) and 0.008 or 0.015
 
 	self:FireBullets({
+		Attacker = self.Owner,
+		Inflictor = self,
 		Num = 1,
 		Src = self.Owner:GetShootPos(),
 		Dir = self.Owner:GetAimVector(),
@@ -99,7 +101,7 @@ if CLIENT then
 end
 
 SWEP.Spawnable = true
-SWEP.PrintName = "Pistol"
+SWEP.PrintName = "HCE Pistol"
 SWEP.Category = "Halo Simple SWEPS"
 SWEP.Author = "BlauBoxx"
 SWEP.HoldType = "pistol"
