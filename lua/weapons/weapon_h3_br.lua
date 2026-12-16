@@ -24,6 +24,7 @@ function SWEP:SetupDataTables()
 end
 
 function SWEP:Holster()
+    self:SetBurstLeft(0)
 	if self.Unscope then self:Unscope() end
 
 	if CLIENT and IsValid(self.Owner) then
@@ -37,6 +38,7 @@ function SWEP:Holster()
 end
 
 function SWEP:Deploy()
+	self:SetBurstLeft(0)
 	if self.Unscope then self:Unscope() end
 	return true
 end
@@ -70,6 +72,7 @@ end
 
 function SWEP:Reload()
 	if self:DefaultReload(ACT_VM_RELOAD) then
+		self:SetBurstLeft(0)
 		self:Unscope()
 		if IsFirstTimePredicted() then
 			self:EmitSound("weapons/smg1/smg1_reload.wav")
@@ -118,6 +121,7 @@ function SWEP:PrimaryAttack()
 end
 
 function SWEP:Think()
+	if not SERVER then return end
 	if self:GetBurstLeft() <= 0 then return end
 	if CurTime() < self:GetNextBurstShot() then return end
 

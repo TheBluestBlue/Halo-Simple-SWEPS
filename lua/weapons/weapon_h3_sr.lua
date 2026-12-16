@@ -95,7 +95,7 @@ function SWEP:PrimaryAttack()
 	if not self:CanPrimaryAttack() then return end
 	
 	local level = self:GetNWInt("M6DZoom", 0)
-	local cone = level == 0 and 0.015 or 0.008 / level
+	local cone = level == 0 and 0.015 or 0.0001 / level
 
 	self:FireBullets({
 		Attacker = self.Owner,

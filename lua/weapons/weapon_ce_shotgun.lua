@@ -34,6 +34,11 @@ end
 function SWEP:PrimaryAttack()
 	if not self:CanPrimaryAttack() then return end
 
+	if self:GetReloading() then
+		if self:Clip1() <= 0 then return end
+		if SERVER then self:SetReloading(false) end
+	end
+
 	self:FireBullets({
 		Attacker = self.Owner,
 		Inflictor = self,
@@ -74,7 +79,6 @@ function SWEP:SetupDataTables()
 	self:NetworkVar("Float", 0, "ReloadTime")
 end
 
-
 function SWEP:Reload()
 	if not SERVER then return end
 	if self:GetReloading() then return end
@@ -86,6 +90,7 @@ function SWEP:Reload()
 
 	self:SetReloading(true)
 	self:SendWeaponAnim(ACT_SHOTGUN_RELOAD_START)
+	self.Owner:SetAnimation(PLAYER_RELOAD)
 	self:SetReloadTime(CurTime() + self.ReloadStartTime)
 	self:SetNextPrimaryFire(CurTime() + self.ReloadStartTime)
 end
